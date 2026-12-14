@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<!-- Кирієнко Д.Р. ПІ-251. Дата виконання: 26.11.2026 -->
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Контакти — SORRYSORRY</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+    <header class="sticky-top">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3 site-navbar" aria-label="Головна навігація">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center" href="index.html">
+                    <img class="logo-img" src="images/logo/sorrysoryy.svg" alt="SORRYSORRY" height="32">
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu"
+                    aria-controls="mainMenu" aria-expanded="false" aria-label="Відкрити меню">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainMenu">
+                    <ul class="navbar-nav ms-auto gap-lg-3 mt-3 mt-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html#catalog">Каталог</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="delivery.html">Доставка</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="contacts.html">Контакти</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#search">Пошук</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="flex-grow-1">
+        <div class="container py-5">
+            <div class="row g-5 align-items-start">
+                <section class="col-12 col-lg-7" id="order">
+                    <h2 class="mb-4">Залишились питання?</h2>
+
+                    <form class="card p-4 shadow-sm order-form" action="#" method="post">
+                        <div class="row g-3">
+                            <div class="col-12 col-md-6">
+                                <label for="order-name" class="form-label">Ім'я</label>
+                                <input type="text" class="form-control" id="order-name" name="name" required>
+                            </div>
+
+                            <div class="col-12 col-md-6">
+                                <label for="order-phone" class="form-label">Телефон</label>
+                                <input type="tel" class="form-control" id="order-phone" name="phone"
+                                    placeholder="+38 (000) 000-00-00" required>
+                            </div>
+
+                            <div class="col-12">
+                                <label for="order-delivery" class="form-label">Тема запитання</label>
+                                <select class="form-select" id="order-delivery" name="delivery">
+                                    <option value="np-branch">Замовлення</option>
+                                    <option value="np-courier">Товар або каталог</option>
+                                    <option value="pickup">Інше</option>
+                                </select>
+                            </div>
+
+                            <div class="col-12">
+                                <label for="order-comment" class="form-label">Коментар</label>
+                                <textarea class="form-control" id="order-comment" name="comment" rows="4"></textarea>
+                            </div>
+
+                            <div class="col-12">
+                                <button class="btn btn-primary px-4" type="submit">Відправити</button>
+                            </div>
+                        </div>
+                    </form>
+                </section>
+
+                <section class="col-12 col-lg-5" id="contacts">
+                    <h1 class="mb-4">Контакти</h1>
+
+                    <h2 class="h4 mb-3">Зв'яжіться з нами</h2>
+                    <address class="card p-4 shadow-sm mb-4 contacts-info">
+                        <p class="mb-2">Телефон: <a class="text-decoration-none" href="tel:+380000000000">+38 (000)
+                                000-00-00</a></p>
+                        <p class="mb-2">Пошта: <a class="text-decoration-none"
+                                href="mailto:info@sorrysorry.example">info@sorrysorry.com</a></p>
+                        <p class="mb-0">Адреса: м. Чернігів, вул. Левка Лук'яненка, 69</p>
+                    </address>
+
+                    <h2 class="h4 mb-3">Графік роботи</h2>
+                    <ul class="custom-list mb-0">
+                        <li>Пн–Пт: 10:00–19:00</li>
+                        <li>Сб: 11:00–17:00</li>
+                        <li>Нд: вихідний</li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white-50 border-top py-4 mt-auto site-footer">
+        <div class="container">
+            <div class="row g-3 align-items-center small">
+                <p class="col-12 col-md-4 mb-0">SORRYSORRY, 2026</p>
+                <p class="col-12 col-md-4 mb-0 text-md-center">м. Чернігів, вул. Левка Лук'яненка, 69</p>
+                <p class="col-12 col-md-4 mb-0 text-md-end">
+                    <a class="footer-link text-decoration-none" href="tel:+380000000000">+38 (000) 000-00-00</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

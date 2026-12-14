@@ -1,0 +1,44 @@
+@font-face {
+    font-family: "Manrope";
+    src: url("../fonts/Manrope-VariableFont_wght.ttf") format("truetype");
+    font-weight: 200 800;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Merriweather";
+    src: url("../fonts/Merriweather-VariableFont_opsz,wdth,wght.ttf") format("truetype");
+    font-weight: 300 900;
+    font-display: swap;
+}
+
+:root {
+    --color-accent: #E01E6F;
+    --color-accent-hover: #C81862;
+    --color-accent-active: #A81251;
+    --color-accent-light: #FF96C1;
+
+    --color-bg: #0E0609;
+    --color-banner: #150E11;
+    --color-card: #1C1719;
+    --color-raised: #2A2528;
+    --color-border-hover: #4A4045;
+    --color-divider: rgba(255, 249, 251, 0.08);
+
+    --color-text-title: #FFF9FB;
+    --color-text-body: #D9CFD3;
+    --color-text-caption: #939091;
+    --color-text-on-accent: #FFFFFF;
+
+    --color-disabled-bg: #3A3236;
+    --color-disabled-text: #7D7578;
+
+    --color-shadow: rgba(0, 0, 0, 0.45);
+    --color-shadow-hover: rgba(0, 0, 0, 0.6);
+
+    --font-body: "Manrope", sans-serif;
+    --font-heading: "Merriweather", serif;
+
+    --step: 0.5rem;
+    --container-width: 1200px;
+}

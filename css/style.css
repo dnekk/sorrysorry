@@ -1,0 +1,459 @@
+:root {
+    --bs-body-bg: var(--color-bg);
+    --bs-body-bg-rgb: 14, 6, 9;
+    --bs-body-color: var(--color-text-body);
+    --bs-body-color-rgb: 217, 207, 211;
+    --bs-body-font-family: var(--font-body);
+    --bs-body-line-height: 1.6;
+    --bs-secondary-color: var(--color-text-caption);
+    --bs-secondary-color-rgb: 147, 144, 145;
+    --bs-emphasis-color: var(--color-text-title);
+    --bs-emphasis-color-rgb: 255, 249, 251;
+    --bs-heading-color: var(--color-text-title);
+    --bs-primary: var(--color-accent);
+    --bs-primary-rgb: 224, 30, 111;
+    --bs-link-color: var(--color-accent-light);
+    --bs-link-color-rgb: 255, 150, 193;
+    --bs-link-hover-color: var(--color-text-title);
+    --bs-link-hover-color-rgb: 255, 249, 251;
+    --bs-border-color: var(--color-raised);
+    --bs-focus-ring-color: rgba(255, 150, 193, 0.35);
+    --bs-border-radius: 0;
+    --bs-border-radius-sm: 0;
+    --bs-border-radius-lg: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+a {
+    color: var(--color-accent-light);
+    transition: color 0.2s ease-out;
+}
+
+a:hover {
+    color: var(--color-text-title);
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 2px solid var(--color-accent-light);
+    outline-offset: 2px;
+}
+
+h1,
+h2 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+}
+
+h1 {
+    font-size: 2rem;
+    line-height: 1.15;
+}
+
+h2 {
+    font-size: 1.375rem;
+    line-height: 1.25;
+}
+
+h3 {
+    font-family: var(--font-body);
+    font-weight: 600;
+}
+
+.site-navbar {
+    background-color: var(--color-bg) !important;
+    border-bottom: 1px solid var(--color-raised);
+}
+
+.site-navbar .navbar-toggler {
+    border-color: var(--color-raised);
+    background-color: var(--color-card);
+}
+
+.site-navbar .navbar-toggler:focus {
+    box-shadow: 0 0 0 0.2rem rgba(255, 150, 193, 0.25);
+}
+
+.logo-img {
+    display: block;
+    filter: invert(1);
+    transition: opacity 0.2s ease-out;
+}
+
+.navbar-brand:hover .logo-img {
+    opacity: 0.8;
+}
+
+.site-navbar .nav-link {
+    position: relative;
+    color: var(--color-text-body);
+    font-size: 0.9375rem;
+    font-weight: 500;
+}
+
+.site-navbar .nav-link:hover,
+.site-navbar .nav-link.active {
+    color: var(--color-text-title);
+}
+
+.site-navbar .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 1px;
+    background-color: var(--color-accent-light);
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform 0.25s ease-out;
+}
+
+.site-navbar .nav-link:hover::after,
+.site-navbar .nav-link.active::after {
+    transform: scaleX(1);
+}
+
+.btn-primary {
+    --bs-btn-bg: var(--color-accent);
+    --bs-btn-border-color: var(--color-accent);
+    --bs-btn-color: var(--color-text-on-accent);
+    --bs-btn-hover-bg: var(--color-accent-hover);
+    --bs-btn-hover-border-color: var(--color-accent-hover);
+    --bs-btn-active-bg: var(--color-accent-active);
+    --bs-btn-active-border-color: var(--color-accent-active);
+    --bs-btn-focus-shadow-rgb: 255, 150, 193;
+    --bs-btn-disabled-bg: var(--color-disabled-bg);
+    --bs-btn-disabled-border-color: var(--color-disabled-bg);
+    --bs-btn-disabled-color: var(--color-disabled-text);
+    font-weight: 600;
+    transition: background-color 0.25s ease-out, border-color 0.25s ease-out, transform 0.2s ease-out;
+}
+
+.btn-outline-secondary {
+    --bs-btn-color: var(--color-text-title);
+    --bs-btn-border-color: var(--color-text-caption);
+    --bs-btn-hover-bg: var(--color-raised);
+    --bs-btn-hover-border-color: var(--color-text-title);
+    --bs-btn-hover-color: var(--color-text-title);
+    --bs-btn-active-bg: var(--color-card);
+    --bs-btn-active-border-color: var(--color-accent-light);
+    --bs-btn-active-color: var(--color-accent-light);
+    --bs-btn-focus-shadow-rgb: 255, 150, 193;
+    font-weight: 600;
+    transition: background-color 0.25s ease-out, border-color 0.25s ease-out, color 0.25s ease-out, transform 0.2s ease-out;
+}
+
+.btn {
+    --bs-btn-font-size: 0.9375rem;
+    --bs-btn-line-height: 1.2;
+    --bs-btn-padding-y: 0.875rem;
+    --bs-btn-padding-x: 1.75rem;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn:active {
+    transform: translateY(1px) scale(0.98);
+}
+
+.product-cart {
+    padding: 0.5rem 1rem;
+    font-size: 0.8125rem;
+}
+
+.product-cart:hover {
+    --bs-btn-hover-bg: var(--color-accent);
+    --bs-btn-hover-border-color: var(--color-accent);
+    --bs-btn-hover-color: var(--color-text-on-accent);
+}
+
+@keyframes fade-up {
+    from {
+        opacity: 0;
+        transform: translateY(1.5rem);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero {
+    background:
+        radial-gradient(circle at 50% 24%, rgba(224, 30, 111, 0.14), transparent 60%),
+        var(--color-banner) !important;
+    padding: 3rem 0 3.5rem !important;
+}
+
+.hero-inner {
+    position: relative;
+    padding-inline: 1.5rem;
+}
+
+.hero-inner::before {
+    content: "";
+    display: block;
+    width: 12rem;
+    max-width: 100%;
+    aspect-ratio: 1 / 1;
+    margin-bottom: 1.5rem;
+    background: url("../images/products/hurry-up-tomorrow-vinyl.webp") center / contain no-repeat;
+    filter: drop-shadow(0 14px 28px var(--color-shadow));
+    animation: fade-up 0.55s ease-out both;
+}
+
+.hero-eyebrow {
+    font-size: 0.8125rem;
+    letter-spacing: 0.12em;
+    margin-bottom: 0.75rem !important;
+    animation: fade-up 0.55s ease-out 0.08s both;
+}
+
+.hero-title {
+    margin-bottom: 1rem !important;
+    animation: fade-up 0.55s ease-out 0.16s both;
+}
+
+.hero-text {
+    font-size: 0.9375rem;
+    max-width: 24rem;
+    color: var(--color-text-body) !important;
+    margin-bottom: 1.75rem !important;
+    animation: fade-up 0.55s ease-out 0.24s both;
+}
+
+.hero-button {
+    width: 100%;
+    max-width: 18rem;
+    padding: 1rem 2rem;
+    animation: fade-up 0.55s ease-out 0.32s both;
+}
+
+.section-link {
+    font-size: 0.8125rem;
+    font-weight: 500;
+}
+
+.section-link::after {
+    content: " →";
+    display: inline-block;
+    transition: transform 0.2s ease-out;
+}
+
+.section-link:hover::after {
+    transform: translateX(4px);
+}
+
+@media (min-width: 768px) {
+    .container {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+
+    .section-link {
+        font-size: 0.9375rem;
+    }
+
+    .hero {
+        padding: 4rem 0 !important;
+        background:
+            radial-gradient(circle at 82% 50%, rgba(224, 30, 111, 0.12), transparent 46%),
+            var(--color-banner) !important;
+    }
+
+    .hero-inner {
+        padding-right: 18rem;
+        min-height: 15rem;
+    }
+
+    .hero-inner::before {
+        position: absolute;
+        right: 1.5rem;
+        top: 50%;
+        width: 14rem;
+        margin-bottom: 0;
+        transform: translateY(-50%);
+        animation: none;
+    }
+
+    .hero-text {
+        font-size: 1rem;
+        max-width: 30rem;
+        margin-bottom: 2rem !important;
+    }
+
+    .hero-button {
+        width: auto;
+        max-width: none;
+    }
+}
+
+@media (min-width: 1200px) {
+    h1 {
+        font-size: 3rem;
+    }
+
+    .hero {
+        padding: 5rem 0 !important;
+    }
+
+    .hero-inner {
+        padding-right: 24rem;
+        min-height: 20rem;
+    }
+
+    .hero-inner::before {
+        width: 20rem;
+    }
+}
+
+.card {
+    --bs-card-bg: var(--color-card);
+    --bs-card-border-color: var(--color-raised);
+    --bs-card-color: var(--color-text-body);
+    --bs-card-border-radius: 0;
+    --bs-card-inner-border-radius: 0;
+}
+
+.category-card,
+.product-card {
+    transition: background-color 0.25s ease-out, border-color 0.25s ease-out, transform 0.25s ease-out;
+}
+
+.category-card:hover,
+.product-card:hover {
+    background-color: var(--color-raised);
+    border-color: var(--color-border-hover);
+    transform: translateY(-4px);
+}
+
+.product-image {
+    filter: drop-shadow(0 10px 18px var(--color-shadow));
+    transition: transform 0.25s ease-out, filter 0.25s ease-out;
+}
+
+.category-card:hover .product-image,
+.product-card:hover .product-image {
+    transform: translateY(-4px) scale(1.04);
+    filter: drop-shadow(0 16px 24px var(--color-shadow-hover));
+}
+
+.card-title-link {
+    color: var(--color-text-title);
+}
+
+.category-card:hover .card-title-link,
+.product-card:hover .card-title-link {
+    color: var(--color-accent-light);
+}
+
+.product-card .card-title {
+    font-size: 1.125rem;
+    line-height: 1.35;
+}
+
+.product-footer {
+    border-top-color: var(--color-divider) !important;
+}
+
+.product-price {
+    font-size: 1.0625rem !important;
+    color: var(--color-accent-light) !important;
+}
+
+.form-label {
+    color: var(--color-text-caption);
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.form-control,
+.form-select {
+    background-color: var(--color-bg);
+    border-color: var(--color-raised);
+    color: var(--color-text-title);
+}
+
+.form-select {
+    --bs-form-select-bg-img: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23D9CFD3' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e");
+}
+
+.form-control::placeholder {
+    color: var(--color-text-caption);
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: var(--color-bg);
+    border-color: var(--color-accent-light);
+    color: var(--color-text-title);
+    box-shadow: 0 0 0 0.2rem rgba(255, 150, 193, 0.2);
+}
+
+.delivery-text {
+    max-width: 42rem;
+}
+
+.custom-list {
+    list-style-type: square;
+    padding-left: 1.5rem;
+}
+
+.custom-list li::marker {
+    color: var(--color-accent-light);
+}
+
+.delivery-table {
+    --bs-table-bg: var(--color-card);
+    --bs-table-color: var(--color-text-body);
+    --bs-table-border-color: var(--color-raised);
+    --bs-table-hover-bg: var(--color-raised);
+    --bs-table-hover-color: var(--color-text-title);
+}
+
+.delivery-table thead th {
+    --bs-table-bg: var(--color-raised);
+    --bs-table-color: var(--color-text-title);
+}
+
+.site-footer {
+    background-color: var(--color-bg) !important;
+    color: var(--color-text-caption) !important;
+}
+
+.footer-link {
+    color: var(--color-text-caption);
+}
+
+.footer-link:hover {
+    color: var(--color-accent-light);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
