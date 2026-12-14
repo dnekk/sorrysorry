@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dnekk.github.io/sorrysorry/sitemap.xml
